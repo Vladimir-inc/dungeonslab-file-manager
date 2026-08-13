@@ -1,0 +1,5 @@
+dist/
+node_modules/
+.claude/
+# prettier парсит .hbs глиммер-парсером, который не понимает handlebars-блоки Foundry
+*.hbs

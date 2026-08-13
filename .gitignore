@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.log
+module.zip
+.release-stage/
+.claude/worktrees/
